@@ -1,0 +1,30 @@
+.calculator_container {
+    width: 100vw;
+    height: 100vh;
+
+    justify-content: center;
+    display: flex;
+
+    align-items: center;
+}
+
+.calculator {
+    width: 300px;
+    height: 400px;
+}
+
+.col {
+    border: 2px solid black;
+    cursor: pointer;
+    text-align: center;
+
+}
+
+.calbuttons:hover {
+    background-color: grey;
+}
+
+input {
+    width: 315px;
+    display: flex;
+}
