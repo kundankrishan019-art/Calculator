@@ -1,11 +1,15 @@
 .calculator_container {
     width: 100vw;
     height: 100vh;
+
     justify-content: center;
     display: flex;
+
     align-items: center;
+
     background: linear-gradient(135deg, #141e30, #243b55);
 }
+
 .calculator {
     width: 300px;
     height: 400px;
@@ -27,14 +31,16 @@ input {
 
     background-color: #334155;
     color: white;
+
     border: none;
     border-radius: 8px;
+
     margin-bottom: 10px;
     padding: 10px;
 
     font-size: 20px;
     text-align: right;
-   
+    outline: none;
 }
 
 #result {
@@ -58,8 +64,8 @@ input {
     border-radius: 8px;
     font-size: 18px;
     font-weight: 500;
-
     transition: all 0.2s ease;
+
 }
 
 /* Hover effect */
@@ -69,8 +75,8 @@ input {
 }
 
 /* Operator buttons */
-.row:first-child .calbuttons {
-    background-color: #0f766e;
+.buttons .row:first-child .calbuttons {
+    background-color: #2563eb;
     color: white;
 }
 
@@ -81,11 +87,10 @@ input {
 }
 
 /* Equal button */
-.row .col-3:last-child {
+.buttons .row:nth-child(4) .calbuttons:last-child {
     background-color: #2563eb;
     color: white;
 }
-
 /* Button click effect */
 .calbuttons:active {
     transform: scale(0.95);
