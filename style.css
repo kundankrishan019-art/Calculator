@@ -1,30 +1,92 @@
 .calculator_container {
     width: 100vw;
     height: 100vh;
-
     justify-content: center;
     display: flex;
-
     align-items: center;
+    background: linear-gradient(135deg, #141e30, #243b55);
 }
-
 .calculator {
     width: 300px;
     height: 400px;
+
+    padding: 20px;
+    background-color: #1e293b;
+
+    border-radius: 15px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.4);
 }
 
+/* Input and result display */
+input {
+    width: 100%;
+    height: 45px;
+
+    display: flex;
+    box-sizing: border-box;
+
+    background-color: #334155;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    padding: 10px;
+
+    font-size: 20px;
+    text-align: right;
+   
+}
+
+#result {
+    color: #38bdf8;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Button styling */
 .col {
-    border: 2px solid black;
+    border: 1px solid #475569;
     cursor: pointer;
     text-align: center;
 
+    background-color: #334155;
+    color: white;
+
+    padding: 12px 0;
+    margin: 2px 0;
+
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 500;
+
+    transition: all 0.2s ease;
 }
 
+/* Hover effect */
 .calbuttons:hover {
-    background-color: grey;
+    background-color: #64748b;
+    transform: scale(1.05);
 }
 
-input {
-    width: 315px;
-    display: flex;
+/* Operator buttons */
+.row:first-child .calbuttons {
+    background-color: #0f766e;
+    color: white;
+}
+
+/* Clear button */
+.col-8 {
+    background-color: #dc2626;
+    color: white;
+}
+
+/* Equal button */
+.row .col-3:last-child {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Button click effect */
+.calbuttons:active {
+    transform: scale(0.95);
 }
